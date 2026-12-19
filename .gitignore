@@ -1,0 +1,20 @@
+# Python / virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+
+# Audio files, stems, and intermediate raw MIDIs (local only)
+*.wav
+*.mp3
+*.webm
+*.m4a
+*.flac
+*.ogg
+separated/
+midis_raw/
+
+# Local scripts / context notes
+*/antigravity_context_*.md
+*/convert_to_midi.py
+*/verify_midi.py
+*/pipeline_meta.json
