@@ -13,7 +13,8 @@ __pycache__/
 separated/
 midis_raw/
 
-# Local scripts / context notes
+# Local scripts / context notes / reference screenshots
+referensi/
 */antigravity_context_*.md
 */convert_to_midi.py
 */verify_midi.py
