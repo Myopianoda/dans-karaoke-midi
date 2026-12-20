@@ -12,6 +12,7 @@ __pycache__/
 *.ogg
 separated/
 midis_raw/
+midis_raw_6s/
 
 # Local scripts / context notes / reference screenshots
 referensi/
